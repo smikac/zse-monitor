@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T05:01:27.864191+01:00",
-    "generated_at_utc": "2026-12-10T04:01:43.190345+00:00",
-    "check_type": "tactical",
+    "generated_at": "2026-12-11T02:04:58.895361+01:00",
+    "generated_at_utc": "2026-12-11T01:05:25.143040+00:00",
+    "check_type": "morning",
     "last_runs": {
       "summary": "2026-07-16",
-      "morning": "2026-12-10",
+      "morning": "2026-12-11",
       "tactical": "2026-12-10"
     }
   },
@@ -64,7 +64,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "RIVP",
@@ -76,20 +76,20 @@
       "horizon_reason": "Vrlo visok prinos sugerira taktičko upravljanje profitom.",
       "quote": {
         "ticker": "RIVP",
-        "last_price": 8.36,
-        "change_pct": -0.24,
-        "turnover_eur": 106056.94,
-        "volume": 12753.0,
-        "vwap_price": 8.316234611464,
+        "last_price": 8.38,
+        "change_pct": 0.24,
+        "turnover_eur": 211417.12,
+        "volume": 25333.0,
+        "vwap_price": 8.3455224410848,
         "market_segment": "RP",
         "isin": "HRRIVPRA0000",
         "is_traded": true
       },
       "technical": {
-        "rsi": 38.83064516129018,
-        "ma50": 8.374826,
+        "rsi": 44.209636517328875,
+        "ma50": 8.345579999999998,
         "trend": "sideways",
-        "status": "RSI 38.8, blizu MA50"
+        "status": "RSI 44.2, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -106,7 +106,7 @@
       "dividend_ex_date": "2026-04-28",
       "dividend_payment_date": "2026-05-07",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 3.23,
+      "dividend_yield_pct": 3.22,
       "annual_forecast": {
         "direction": "NEUTRALNO",
         "confidence": 0.46,
@@ -120,7 +120,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "KOEI",
@@ -132,20 +132,20 @@
       "horizon_reason": "Vrlo visok prinos sugerira taktičko upravljanje profitom.",
       "quote": {
         "ticker": "KOEI",
-        "last_price": 1198.0,
-        "change_pct": -0.17,
-        "turnover_eur": 465414.0,
-        "volume": 388.0,
-        "vwap_price": 1199.5206185567,
+        "last_price": 1190.0,
+        "change_pct": -0.67,
+        "turnover_eur": 402824.0,
+        "volume": 338.0,
+        "vwap_price": 1191.7869822485,
         "market_segment": "RO",
         "isin": "HRKOEIRA0009",
         "is_traded": true
       },
       "technical": {
-        "rsi": 39.5851753610373,
-        "ma50": 1199.09676,
+        "rsi": 34.521701098284026,
+        "ma50": 1198.3781960000001,
         "trend": "sideways",
-        "status": "RSI 39.6, blizu MA50"
+        "status": "RSI 34.5, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -162,7 +162,7 @@
       "dividend_ex_date": "2026-06-25",
       "dividend_payment_date": "2026-07-10",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 0.33,
+      "dividend_yield_pct": 0.34,
       "annual_forecast": {
         "direction": "NEUTRALNO",
         "confidence": 0.46,
@@ -176,7 +176,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "DLKV",
@@ -188,20 +188,20 @@
       "horizon_reason": "Nema izraženog kratkoročnog rizika, pa se pozicija tretira kao dugoročna.",
       "quote": {
         "ticker": "DLKV",
-        "last_price": 14.55,
-        "change_pct": 0.34,
-        "turnover_eur": 10257.3,
-        "volume": 706.0,
-        "vwap_price": 14.528753541076,
+        "last_price": 14.5,
+        "change_pct": -0.34,
+        "turnover_eur": 14866.5,
+        "volume": 1025.0,
+        "vwap_price": 14.503902439024,
         "market_segment": "RO",
         "isin": "HRDLKVRA0006",
         "is_traded": true
       },
       "technical": {
-        "rsi": 45.409795717450145,
-        "ma50": 14.472415999999999,
+        "rsi": 37.77624309392267,
+        "ma50": 14.54347,
         "trend": "sideways",
-        "status": "RSI 45.4, blizu MA50"
+        "status": "RSI 37.8, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -231,7 +231,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "HT",
@@ -243,20 +243,20 @@
       "horizon_reason": "Veći udio u portfelju i miran sentiment podržavaju dugoročno držanje.",
       "quote": {
         "ticker": "HT",
-        "last_price": 39.4,
-        "change_pct": 1.55,
-        "turnover_eur": 167953.8,
-        "volume": 4302.0,
-        "vwap_price": 39.040864714086,
+        "last_price": 39.7,
+        "change_pct": 0.76,
+        "turnover_eur": 177741.6,
+        "volume": 4484.0,
+        "vwap_price": 39.639072256913,
         "market_segment": "RP",
         "isin": "HRHT00RA0005",
         "is_traded": true
       },
       "technical": {
-        "rsi": 61.55604133545309,
-        "ma50": 38.60591,
-        "trend": "uptrend",
-        "status": "RSI 61.6, cijena iznad MA50"
+        "rsi": 50.69593647828138,
+        "ma50": 39.284064,
+        "trend": "sideways",
+        "status": "RSI 50.7, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -273,13 +273,13 @@
       "dividend_ex_date": "2026-06-03",
       "dividend_payment_date": "2026-07-03",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 4.29,
+      "dividend_yield_pct": 4.26,
       "annual_forecast": {
-        "direction": "RAST",
-        "confidence": 0.63,
-        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
+        "direction": "NEUTRALNO",
+        "confidence": 0.46,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
         "drivers": [
-          "cijena je iznad simuliranog MA50 trenda",
+          "tehnički trend je bočan",
           "promet je povišen",
           "ZSE navodi dividendu 1.69 EUR po dionici"
         ]
@@ -287,7 +287,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "JDRN",
@@ -342,7 +342,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "HPB",
@@ -355,19 +355,19 @@
       "quote": {
         "ticker": "HPB",
         "last_price": 356.0,
-        "change_pct": 1.71,
-        "turnover_eur": 3192.0,
-        "volume": 9.0,
-        "vwap_price": 354.66666666667,
+        "change_pct": 0.0,
+        "turnover_eur": 17726.0,
+        "volume": 50.0,
+        "vwap_price": 354.52,
         "market_segment": "RO",
         "isin": "HRHPB0RA0002",
         "is_traded": true
       },
       "technical": {
-        "rsi": 63.83727493055633,
-        "ma50": 348.127236,
-        "trend": "uptrend",
-        "status": "RSI 63.8, cijena iznad MA50"
+        "rsi": 41.457213283387944,
+        "ma50": 355.584542,
+        "trend": "sideways",
+        "status": "RSI 41.5, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -386,18 +386,18 @@
       "dividend_status": "MojeDionice 2026",
       "dividend_yield_pct": 2.46,
       "annual_forecast": {
-        "direction": "RAST",
-        "confidence": 0.58,
-        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
+        "direction": "NEUTRALNO",
+        "confidence": 0.41,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
         "drivers": [
-          "cijena je iznad simuliranog MA50 trenda",
+          "tehnički trend je bočan",
           "ZSE navodi dividendu 8.77 EUR po dionici"
         ]
       },
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "AUHR",
@@ -411,12 +411,12 @@
         "ticker": "AUHR",
         "last_price": 300.0,
         "change_pct": 0.0,
-        "turnover_eur": 2400.0,
-        "volume": 8.0,
-        "vwap_price": 300.0,
+        "turnover_eur": 0.0,
+        "volume": 0.0,
+        "vwap_price": 0.0,
         "market_segment": "RR",
         "isin": "HRAUHRRA0009",
-        "is_traded": true
+        "is_traded": false
       },
       "technical": {
         "rsi": 41.45746003961484,
@@ -442,17 +442,18 @@
       "dividend_yield_pct": 3.0,
       "annual_forecast": {
         "direction": "NEUTRALNO",
-        "confidence": 0.41,
+        "confidence": 0.39,
         "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
         "drivers": [
           "tehnički trend je bočan",
+          "nema današnjeg prometa",
           "ZSE navodi dividendu 9.00 EUR po dionici"
         ]
       },
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "ERNT",
@@ -464,20 +465,20 @@
       "horizon_reason": "Nema izraženog kratkoročnog rizika, pa se pozicija tretira kao dugoročna.",
       "quote": {
         "ticker": "ERNT",
-        "last_price": 216.0,
-        "change_pct": -0.92,
-        "turnover_eur": 72868.0,
-        "volume": 333.0,
-        "vwap_price": 218.82282282282,
+        "last_price": 220.0,
+        "change_pct": 1.85,
+        "turnover_eur": 4600.0,
+        "volume": 21.0,
+        "vwap_price": 219.04761904762,
         "market_segment": "RR",
         "isin": "HRERNTRA0000",
         "is_traded": true
       },
       "technical": {
-        "rsi": 32.279402227954606,
-        "ma50": 218.18224599999996,
-        "trend": "sideways",
-        "status": "RSI 32.3, blizu MA50"
+        "rsi": 65.85572282647829,
+        "ma50": 214.757506,
+        "trend": "uptrend",
+        "status": "RSI 65.9, cijena iznad MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -494,21 +495,20 @@
       "dividend_ex_date": "2026-06-15",
       "dividend_payment_date": "2026-07-07",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 6.26,
+      "dividend_yield_pct": 6.15,
       "annual_forecast": {
-        "direction": "NEUTRALNO",
-        "confidence": 0.46,
-        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "direction": "RAST",
+        "confidence": 0.58,
+        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
         "drivers": [
-          "tehnički trend je bočan",
-          "promet je povišen",
+          "cijena je iznad simuliranog MA50 trenda",
           "ZSE navodi dividendu 13.52 EUR po dionici"
         ]
       },
       "pnl_eur": null,
       "pnl_pct": null,
-      "wow_event": true,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "wow_event": false,
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "ZABA",
@@ -520,20 +520,20 @@
       "horizon_reason": "Veći udio u portfelju i miran sentiment podržavaju dugoročno držanje.",
       "quote": {
         "ticker": "ZABA",
-        "last_price": 23.0,
-        "change_pct": 0.0,
-        "turnover_eur": 43254.4,
-        "volume": 1887.0,
-        "vwap_price": 22.92231054584,
+        "last_price": 23.1,
+        "change_pct": 0.43,
+        "turnover_eur": 49847.0,
+        "volume": 2167.0,
+        "vwap_price": 23.002768804799,
         "market_segment": "RR",
         "isin": "HRZABARA0009",
         "is_traded": true
       },
       "technical": {
-        "rsi": 41.46011716989626,
-        "ma50": 22.973159999999996,
+        "rsi": 46.50179996869628,
+        "ma50": 22.951363999999998,
         "trend": "sideways",
-        "status": "RSI 41.5, blizu MA50"
+        "status": "RSI 46.5, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -550,7 +550,7 @@
       "dividend_ex_date": "2026-04-15",
       "dividend_payment_date": "2026-04-29",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 5.52,
+      "dividend_yield_pct": 5.5,
       "annual_forecast": {
         "direction": "NEUTRALNO",
         "confidence": 0.46,
@@ -564,7 +564,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     },
     {
       "ticker": "ZITO",
@@ -576,20 +576,20 @@
       "horizon_reason": "Nema izraženog kratkoročnog rizika, pa se pozicija tretira kao dugoročna.",
       "quote": {
         "ticker": "ZITO",
-        "last_price": 18.0,
-        "change_pct": 0.0,
-        "turnover_eur": 0.0,
-        "volume": 0.0,
-        "vwap_price": 0.0,
+        "last_price": 17.9,
+        "change_pct": -0.56,
+        "turnover_eur": 4403.4,
+        "volume": 246.0,
+        "vwap_price": 17.9,
         "market_segment": "RO",
         "isin": "HRZTOSRB0002",
-        "is_traded": false
+        "is_traded": true
       },
       "technical": {
-        "rsi": 41.45873320537442,
-        "ma50": 17.978988,
+        "rsi": 35.554341889677545,
+        "ma50": 18.001908,
         "trend": "sideways",
-        "status": "RSI 41.5, blizu MA50"
+        "status": "RSI 35.6, blizu MA50"
       },
       "sentiment": {
         "sentiment": "neutral",
@@ -606,172 +606,92 @@
       "dividend_ex_date": "2026-06-25",
       "dividend_payment_date": "2026-07-03",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 3.39,
+      "dividend_yield_pct": 3.41,
       "annual_forecast": {
         "direction": "NEUTRALNO",
-        "confidence": 0.39,
+        "confidence": 0.41,
         "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
         "drivers": [
           "tehnički trend je bočan",
-          "nema današnjeg prometa",
           "ZSE navodi dividendu 0.61 EUR po dionici"
         ]
       },
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-10T05:01:27.864191+01:00"
+      "checked_at": "2026-12-11T02:04:58.895361+01:00"
     }
   ],
   "opportunities": [
     {
-      "ticker": "PODR",
+      "ticker": "TMY",
       "quote": {
-        "ticker": "PODR",
-        "last_price": 147.5,
-        "change_pct": 2.08,
-        "turnover_eur": 73812.5,
-        "volume": 506.0,
-        "vwap_price": 145.87450592885,
-        "market_segment": "RP",
-        "isin": "HRPODRRA0004",
+        "ticker": "TMY",
+        "last_price": 87.0,
+        "change_pct": 4.82,
+        "turnover_eur": 128254.0,
+        "volume": 1518.0,
+        "vwap_price": 84.488801054018,
+        "market_segment": "RO",
+        "isin": "HRTMY0RA0006",
         "is_traded": true
       },
       "technical": {
-        "rsi": 69.22096931584116,
-        "ma50": 143.569566,
+        "rsi": 94.32878044468036,
+        "ma50": 82.63547399999999,
         "trend": "uptrend",
-        "status": "RSI 69.2, cijena iznad MA50"
+        "status": "RSI 94.3, cijena iznad MA50"
       },
       "action": "KUPI",
-      "reason": "Likvidnost, dnevni momentum i tehnički trend su pozitivni. Dodatno: dividendni prinos oko 2.17%, 12-mjesečna prognoza naginje rastu.",
-      "score": 11.316,
-      "has_dividend": true,
-      "dividend_per_share": 3.2,
-      "dividend_currency": "EUR",
-      "dividend_ex_date": "2026-06-29",
-      "dividend_payment_date": "2026-07-10",
-      "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 2.17,
+      "reason": "Likvidnost, dnevni momentum i tehnički trend su pozitivni. Dodatno: 12-mjesečna prognoza naginje rastu.",
+      "score": 14.385,
+      "has_dividend": false,
+      "dividend_per_share": null,
+      "dividend_currency": null,
+      "dividend_ex_date": null,
+      "dividend_payment_date": null,
+      "dividend_status": null,
+      "dividend_yield_pct": null,
       "annual_forecast": {
         "direction": "RAST",
-        "confidence": 0.72,
+        "confidence": 0.66,
         "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
         "drivers": [
           "cijena je iznad simuliranog MA50 trenda",
           "dnevni momentum je pozitivan",
-          "promet je povišen",
-          "ZSE navodi dividendu 3.20 EUR po dionici"
+          "promet je povišen"
         ]
       }
     },
     {
-      "ticker": "LKRI",
+      "ticker": "INA",
       "quote": {
-        "ticker": "LKRI",
-        "last_price": 12.0,
-        "change_pct": 2.56,
-        "turnover_eur": 10276.2,
-        "volume": 867.0,
-        "vwap_price": 11.852595155709,
+        "ticker": "INA",
+        "last_price": 530.0,
+        "change_pct": 3.92,
+        "turnover_eur": 12710.0,
+        "volume": 24.0,
+        "vwap_price": 529.58333333333,
         "market_segment": "RO",
-        "isin": "HRLKRIRA0007",
+        "isin": "HRINA0RA0007",
         "is_traded": true
       },
       "technical": {
-        "rsi": 76.15048706751764,
-        "ma50": 11.609672000000003,
+        "rsi": 93.52306827391318,
+        "ma50": 503.93087999999995,
         "trend": "uptrend",
-        "status": "RSI 76.2, cijena iznad MA50"
+        "status": "RSI 93.5, cijena iznad MA50"
       },
       "action": "KUPI",
-      "reason": "Likvidnost, dnevni momentum i tehnički trend su pozitivni. Dodatno: 12-mjesečna prognoza naginje rastu.",
-      "score": 9.766,
-      "has_dividend": false,
-      "dividend_per_share": null,
-      "dividend_currency": null,
-      "dividend_ex_date": null,
-      "dividend_payment_date": null,
-      "dividend_status": null,
-      "dividend_yield_pct": null,
-      "annual_forecast": {
-        "direction": "RAST",
-        "confidence": 0.61,
-        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
-        "drivers": [
-          "cijena je iznad simuliranog MA50 trenda",
-          "dnevni momentum je pozitivan"
-        ]
-      }
-    },
-    {
-      "ticker": "ULPL",
-      "quote": {
-        "ticker": "ULPL",
-        "last_price": 6.7,
-        "change_pct": 3.88,
-        "turnover_eur": 6024.0,
-        "volume": 927.0,
-        "vwap_price": 6.4983818770227,
-        "market_segment": "RR",
-        "isin": "HRULPLRA0002",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 93.10544611819248,
-        "ma50": 6.373729999999999,
-        "trend": "uptrend",
-        "status": "RSI 93.1, cijena iznad MA50"
-      },
-      "action": "KUPI",
-      "reason": "Kombinacija relativne isplativosti, dividende/prognoze i tržišne likvidnosti je pozitivna. Dodatno: 12-mjesečna prognoza naginje rastu.",
-      "score": 7.0,
-      "has_dividend": false,
-      "dividend_per_share": null,
-      "dividend_currency": null,
-      "dividend_ex_date": null,
-      "dividend_payment_date": null,
-      "dividend_status": null,
-      "dividend_yield_pct": null,
-      "annual_forecast": {
-        "direction": "RAST",
-        "confidence": 0.61,
-        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
-        "drivers": [
-          "cijena je iznad simuliranog MA50 trenda",
-          "dnevni momentum je pozitivan"
-        ]
-      }
-    },
-    {
-      "ticker": "GRNL",
-      "quote": {
-        "ticker": "GRNL",
-        "last_price": 5.6,
-        "change_pct": 2.75,
-        "turnover_eur": 3439.2,
-        "volume": 628.0,
-        "vwap_price": 5.4764331210191,
-        "market_segment": "RO",
-        "isin": "HRGRNLRA0006",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 78.83369330453567,
-        "ma50": 5.404814,
-        "trend": "uptrend",
-        "status": "RSI 78.8, cijena iznad MA50"
-      },
-      "action": "KUPI",
-      "reason": "Kombinacija relativne isplativosti, dividende/prognoze i tržišne likvidnosti je pozitivna. Dodatno: 12-mjesečna prognoza naginje rastu.",
-      "score": 6.505,
+      "reason": "Likvidnost, dnevni momentum i tehnički trend su pozitivni. Dodatno: dividendni prinos oko 3.17%, 12-mjesečna prognoza naginje rastu.",
+      "score": 12.284,
       "has_dividend": true,
-      "dividend_per_share": 0.11,
+      "dividend_per_share": 16.8,
       "dividend_currency": "EUR",
-      "dividend_ex_date": "2026-06-11",
-      "dividend_payment_date": "2026-07-13",
+      "dividend_ex_date": "2026-06-16",
+      "dividend_payment_date": "2026-07-10",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 1.96,
+      "dividend_yield_pct": 3.17,
       "annual_forecast": {
         "direction": "RAST",
         "confidence": 0.67,
@@ -779,124 +699,7 @@
         "drivers": [
           "cijena je iznad simuliranog MA50 trenda",
           "dnevni momentum je pozitivan",
-          "ZSE navodi dividendu 0.11 EUR po dionici"
-        ]
-      }
-    },
-    {
-      "ticker": "SPAN",
-      "quote": {
-        "ticker": "SPAN",
-        "last_price": 49.4,
-        "change_pct": 1.44,
-        "turnover_eur": 8884.0,
-        "volume": 180.0,
-        "vwap_price": 49.355555555556,
-        "market_segment": "RO",
-        "isin": "HRSPANRA0007",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 60.006313131313114,
-        "ma50": 48.470938,
-        "trend": "uptrend",
-        "status": "RSI 60.0, cijena iznad MA50"
-      },
-      "action": "KUPI",
-      "reason": "Kombinacija relativne isplativosti, dividende/prognoze i tržišne likvidnosti je pozitivna. Dodatno: dividendni prinos oko 2.73%, 12-mjesečna prognoza naginje rastu.",
-      "score": 5.573,
-      "has_dividend": true,
-      "dividend_per_share": 1.35,
-      "dividend_currency": "EUR",
-      "dividend_ex_date": "2026-06-24",
-      "dividend_payment_date": "2026-07-03",
-      "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 2.73,
-      "annual_forecast": {
-        "direction": "RAST",
-        "confidence": 0.58,
-        "summary": "Model očekuje veću vjerojatnost rasta u sljedećih godinu dana, uz normalan tržišni rizik.",
-        "drivers": [
-          "cijena je iznad simuliranog MA50 trenda",
-          "ZSE navodi dividendu 1.35 EUR po dionici"
-        ]
-      }
-    },
-    {
-      "ticker": "ADRS2",
-      "quote": {
-        "ticker": "ADRS2",
-        "last_price": 111.0,
-        "change_pct": 0.91,
-        "turnover_eur": 246569.5,
-        "volume": 2241.0,
-        "vwap_price": 110.02655064703,
-        "market_segment": "RR",
-        "isin": "HRADRSPA0009",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 52.67051788790928,
-        "ma50": 109.633086,
-        "trend": "sideways",
-        "status": "RSI 52.7, blizu MA50"
-      },
-      "action": "PRATI",
-      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti.",
-      "score": 3.91,
-      "has_dividend": false,
-      "dividend_per_share": null,
-      "dividend_currency": null,
-      "dividend_ex_date": null,
-      "dividend_payment_date": null,
-      "dividend_status": null,
-      "dividend_yield_pct": null,
-      "annual_forecast": {
-        "direction": "NEUTRALNO",
-        "confidence": 0.4,
-        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
-        "drivers": [
-          "tehnički trend je bočan",
-          "promet je povišen"
-        ]
-      }
-    },
-    {
-      "ticker": "TMY",
-      "quote": {
-        "ticker": "TMY",
-        "last_price": 83.0,
-        "change_pct": 0.0,
-        "turnover_eur": 959382.5,
-        "volume": 11557.0,
-        "vwap_price": 83.013108938306,
-        "market_segment": "RO",
-        "isin": "HRTMY0RA0006",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 41.45681581685743,
-        "ma50": 82.903142,
-        "trend": "sideways",
-        "status": "RSI 41.5, blizu MA50"
-      },
-      "action": "PRATI",
-      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti.",
-      "score": 3.0,
-      "has_dividend": false,
-      "dividend_per_share": null,
-      "dividend_currency": null,
-      "dividend_ex_date": null,
-      "dividend_payment_date": null,
-      "dividend_status": null,
-      "dividend_yield_pct": null,
-      "annual_forecast": {
-        "direction": "NEUTRALNO",
-        "confidence": 0.4,
-        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
-        "drivers": [
-          "tehnički trend je bočan",
-          "promet je povišen"
+          "ZSE navodi dividendu 16.80 EUR po dionici"
         ]
       }
     },
@@ -905,23 +708,23 @@
       "quote": {
         "ticker": "KODT",
         "last_price": 4900.0,
-        "change_pct": -0.61,
-        "turnover_eur": 137230.0,
-        "volume": 28.0,
-        "vwap_price": 4901.0714285714,
+        "change_pct": 0.0,
+        "turnover_eur": 279520.0,
+        "volume": 57.0,
+        "vwap_price": 4903.8596491228,
         "market_segment": "RR",
         "isin": "HRKODTRA0007",
         "is_traded": true
       },
       "technical": {
-        "rsi": 35.0814061054579,
-        "ma50": 4930.896916000001,
+        "rsi": 41.45725135618761,
+        "ma50": 4894.281666,
         "trend": "sideways",
-        "status": "RSI 35.1, blizu MA50"
+        "status": "RSI 41.5, blizu MA50"
       },
       "action": "PRATI",
       "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti.",
-      "score": 2.81,
+      "score": 3.675,
       "has_dividend": true,
       "dividend_per_share": 94.7,
       "dividend_currency": "EUR",
@@ -941,41 +744,42 @@
       }
     },
     {
-      "ticker": "ARNT",
+      "ticker": "PODR",
       "quote": {
-        "ticker": "ARNT",
-        "last_price": 45.4,
-        "change_pct": 0.89,
-        "turnover_eur": 6201.4,
-        "volume": 137.0,
-        "vwap_price": 45.265693430657,
+        "ticker": "PODR",
+        "last_price": 146.0,
+        "change_pct": -1.02,
+        "turnover_eur": 273314.0,
+        "volume": 1858.0,
+        "vwap_price": 147.10118406889,
         "market_segment": "RP",
-        "isin": "HRARNTRA0004",
+        "isin": "HRPODRRA0004",
         "is_traded": true
       },
       "technical": {
-        "rsi": 52.40412371134002,
-        "ma50": 44.85205,
+        "rsi": 31.421231073767515,
+        "ma50": 147.65389,
         "trend": "sideways",
-        "status": "RSI 52.4, blizu MA50"
+        "status": "RSI 31.4, blizu MA50"
       },
       "action": "PRATI",
-      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 2.75%.",
-      "score": 1.977,
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 2.19%.",
+      "score": 2.747,
       "has_dividend": true,
-      "dividend_per_share": 1.25,
+      "dividend_per_share": 3.2,
       "dividend_currency": "EUR",
-      "dividend_ex_date": "2026-06-09",
-      "dividend_payment_date": "2026-06-16",
+      "dividend_ex_date": "2026-06-29",
+      "dividend_payment_date": "2026-07-10",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 2.75,
+      "dividend_yield_pct": 2.19,
       "annual_forecast": {
         "direction": "NEUTRALNO",
-        "confidence": 0.41,
+        "confidence": 0.46,
         "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
         "drivers": [
           "tehnički trend je bočan",
-          "ZSE navodi dividendu 1.25 EUR po dionici"
+          "promet je povišen",
+          "ZSE navodi dividendu 3.20 EUR po dionici"
         ]
       }
     },
@@ -985,9 +789,9 @@
         "ticker": "IG",
         "last_price": 64.0,
         "change_pct": 0.0,
-        "turnover_eur": 12800.0,
-        "volume": 200.0,
-        "vwap_price": 64.0,
+        "turnover_eur": 29645.6,
+        "volume": 463.0,
+        "vwap_price": 64.029373650108,
         "market_segment": "RO",
         "isin": "HRIG00RA0009",
         "is_traded": true
@@ -1000,7 +804,7 @@
       },
       "action": "PRATI",
       "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 4.69%.",
-      "score": 1.897,
+      "score": 2.234,
       "has_dividend": true,
       "dividend_per_share": 3.0,
       "dividend_currency": "EUR",
@@ -1019,73 +823,34 @@
       }
     },
     {
-      "ticker": "IKBA",
-      "quote": {
-        "ticker": "IKBA",
-        "last_price": 615.0,
-        "change_pct": 0.0,
-        "turnover_eur": 7380.0,
-        "volume": 12.0,
-        "vwap_price": 615.0,
-        "market_segment": "RR",
-        "isin": "HRIKBARA0008",
-        "is_traded": true
-      },
-      "technical": {
-        "rsi": 41.45731748421467,
-        "ma50": 614.2822920000001,
-        "trend": "sideways",
-        "status": "RSI 41.5, blizu MA50"
-      },
-      "action": "PRATI",
-      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 2.76%.",
-      "score": 1.114,
-      "has_dividend": true,
-      "dividend_per_share": 17.0,
-      "dividend_currency": "EUR",
-      "dividend_ex_date": "2026-04-02",
-      "dividend_payment_date": "2026-04-23",
-      "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 2.76,
-      "annual_forecast": {
-        "direction": "NEUTRALNO",
-        "confidence": 0.41,
-        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
-        "drivers": [
-          "tehnički trend je bočan",
-          "ZSE navodi dividendu 17.00 EUR po dionici"
-        ]
-      }
-    },
-    {
       "ticker": "ADPL",
       "quote": {
         "ticker": "ADPL",
-        "last_price": 21.0,
-        "change_pct": -0.94,
-        "turnover_eur": 25399.0,
-        "volume": 1204.0,
-        "vwap_price": 21.095514950166,
+        "last_price": 21.1,
+        "change_pct": 0.48,
+        "turnover_eur": 20982.0,
+        "volume": 994.0,
+        "vwap_price": 21.108651911469,
         "market_segment": "RP",
         "isin": "HRADPLRA0006",
         "is_traded": true
       },
       "technical": {
-        "rsi": 32.105885832593785,
-        "ma50": 21.217302,
+        "rsi": 47.11654329488726,
+        "ma50": 20.951306,
         "trend": "sideways",
-        "status": "RSI 32.1, blizu MA50"
+        "status": "RSI 47.1, blizu MA50"
       },
       "action": "PRATI",
-      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 3.81%.",
-      "score": 0.901,
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 3.79%.",
+      "score": 2.226,
       "has_dividend": true,
       "dividend_per_share": 0.8,
       "dividend_currency": "EUR",
       "dividend_ex_date": "2026-07-22",
       "dividend_payment_date": "2026-07-28",
       "dividend_status": "MojeDionice 2026",
-      "dividend_yield_pct": 3.81,
+      "dividend_yield_pct": 3.79,
       "annual_forecast": {
         "direction": "NEUTRALNO",
         "confidence": 0.41,
@@ -1095,18 +860,251 @@
           "ZSE navodi dividendu 0.80 EUR po dionici"
         ]
       }
+    },
+    {
+      "ticker": "MONP",
+      "quote": {
+        "ticker": "MONP",
+        "last_price": 9.8,
+        "change_pct": 1.03,
+        "turnover_eur": 2156.0,
+        "volume": 220.0,
+        "vwap_price": 9.8,
+        "market_segment": "RR",
+        "isin": "HRMONPRA0007",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 54.28571428571458,
+        "ma50": 9.664909999999999,
+        "trend": "sideways",
+        "status": "RSI 54.3, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 2.45%.",
+      "score": 1.931,
+      "has_dividend": true,
+      "dividend_per_share": 0.24,
+      "dividend_currency": "EUR",
+      "dividend_ex_date": "2026-07-22",
+      "dividend_payment_date": "2026-07-31",
+      "dividend_status": "MojeDionice 2026",
+      "dividend_yield_pct": 2.45,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.41,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan",
+          "ZSE navodi dividendu 0.24 EUR po dionici"
+        ]
+      }
+    },
+    {
+      "ticker": "CKML",
+      "quote": {
+        "ticker": "CKML",
+        "last_price": 10.0,
+        "change_pct": 0.0,
+        "turnover_eur": 3430.0,
+        "volume": 343.0,
+        "vwap_price": 10.0,
+        "market_segment": "RO",
+        "isin": "HRCKMLRA0008",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 41.45077720207249,
+        "ma50": 9.988332,
+        "trend": "sideways",
+        "status": "RSI 41.5, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 5.00%.",
+      "score": 1.819,
+      "has_dividend": true,
+      "dividend_per_share": 0.5,
+      "dividend_currency": "EUR",
+      "dividend_ex_date": "2026-08-28",
+      "dividend_payment_date": "2026-09-15",
+      "dividend_status": "MojeDionice 2026",
+      "dividend_yield_pct": 5.0,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.41,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan",
+          "ZSE navodi dividendu 0.50 EUR po dionici"
+        ]
+      }
+    },
+    {
+      "ticker": "KODT2",
+      "quote": {
+        "ticker": "KODT2",
+        "last_price": 4740.0,
+        "change_pct": 0.0,
+        "turnover_eur": 76270.0,
+        "volume": 16.0,
+        "vwap_price": 4766.875,
+        "market_segment": "RR",
+        "isin": "HRKODTPA0009",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 41.457258413076815,
+        "ma50": 4734.468388,
+        "trend": "sideways",
+        "status": "RSI 41.5, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti.",
+      "score": 1.525,
+      "has_dividend": false,
+      "dividend_per_share": null,
+      "dividend_currency": null,
+      "dividend_ex_date": null,
+      "dividend_payment_date": null,
+      "dividend_status": null,
+      "dividend_yield_pct": null,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.4,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan",
+          "promet je povišen"
+        ]
+      }
+    },
+    {
+      "ticker": "ADRS2",
+      "quote": {
+        "ticker": "ADRS2",
+        "last_price": 112.0,
+        "change_pct": 0.9,
+        "turnover_eur": 15341.0,
+        "volume": 139.0,
+        "vwap_price": 110.36690647482,
+        "market_segment": "RR",
+        "isin": "HRADRSPA0009",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 52.53755310963174,
+        "ma50": 110.63449600000001,
+        "trend": "sideways",
+        "status": "RSI 52.5, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti.",
+      "score": 1.207,
+      "has_dividend": false,
+      "dividend_per_share": null,
+      "dividend_currency": null,
+      "dividend_ex_date": null,
+      "dividend_payment_date": null,
+      "dividend_status": null,
+      "dividend_yield_pct": null,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.35,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan"
+        ]
+      }
+    },
+    {
+      "ticker": "ATGR",
+      "quote": {
+        "ticker": "ATGR",
+        "last_price": 55.0,
+        "change_pct": 0.0,
+        "turnover_eur": 2080.0,
+        "volume": 38.0,
+        "vwap_price": 54.736842105263,
+        "market_segment": "RP",
+        "isin": "HRATGRRA0003",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 41.45728643216081,
+        "ma50": 54.93580599999999,
+        "trend": "sideways",
+        "status": "RSI 41.5, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 3.18%.",
+      "score": 1.155,
+      "has_dividend": true,
+      "dividend_per_share": 1.75,
+      "dividend_currency": "EUR",
+      "dividend_ex_date": "2026-06-25",
+      "dividend_payment_date": "2026-07-02",
+      "dividend_status": "MojeDionice 2026",
+      "dividend_yield_pct": 3.18,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.41,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan",
+          "ZSE navodi dividendu 1.75 EUR po dionici"
+        ]
+      }
+    },
+    {
+      "ticker": "SPAN",
+      "quote": {
+        "ticker": "SPAN",
+        "last_price": 49.0,
+        "change_pct": -0.81,
+        "turnover_eur": 2940.0,
+        "volume": 60.0,
+        "vwap_price": 49.0,
+        "market_segment": "RO",
+        "isin": "HRSPANRA0007",
+        "is_traded": true
+      },
+      "technical": {
+        "rsi": 33.24745588045849,
+        "ma50": 49.42902,
+        "trend": "sideways",
+        "status": "RSI 33.2, blizu MA50"
+      },
+      "action": "PRATI",
+      "reason": "Signal nije dovoljno jak za kupnju, ali vrijedi pratiti. Dodatno: dividendni prinos oko 2.76%.",
+      "score": 0.215,
+      "has_dividend": true,
+      "dividend_per_share": 1.35,
+      "dividend_currency": "EUR",
+      "dividend_ex_date": "2026-06-24",
+      "dividend_payment_date": "2026-07-03",
+      "dividend_status": "MojeDionice 2026",
+      "dividend_yield_pct": 2.76,
+      "annual_forecast": {
+        "direction": "NEUTRALNO",
+        "confidence": 0.41,
+        "summary": "Signal nije dovoljno jak; očekivanje je neutralno uz potrebu dodatnog praćenja.",
+        "drivers": [
+          "tehnički trend je bočan",
+          "ZSE navodi dividendu 1.35 EUR po dionici"
+        ]
+      }
     }
   ],
   "forum_signals": [
     {
-      "ticker": "ADPL",
+      "ticker": "HT",
       "action": "KUPI",
       "summary": "Što smo danas tržili. Quote from trial + OPTE danas je to bilo isplativo. Ne bude li sutra u prvom dijelu dana novog većeg istresanja po lijevoj strani i rušenja cijene na većem volumenu, valjalo bi se opet namjestiti na",
       "source_url": "https://dionice.net/forum/tema/61-sto-smo-danas-trzili/",
       "confidence": 0.67
     },
     {
-      "ticker": "HT",
+      "ticker": "ADPL",
       "action": "KUPI",
       "summary": "Što smo danas tržili. Quote from trial + OPTE danas je to bilo isplativo. Ne bude li sutra u prvom dijelu dana novog većeg istresanja po lijevoj strani i rušenja cijene na većem volumenu, valjalo bi se opet namjestiti na",
       "source_url": "https://dionice.net/forum/tema/61-sto-smo-danas-trzili/",
