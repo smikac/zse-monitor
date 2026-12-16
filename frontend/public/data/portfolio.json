@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T19:38:53.741548+01:00",
-    "generated_at_utc": "2026-12-16T18:39:10.438860+00:00",
-    "check_type": "morning",
+    "generated_at": "2026-12-16T22:38:11.599194+01:00",
+    "generated_at_utc": "2026-12-16T21:38:28.467113+00:00",
+    "check_type": "tactical",
     "last_runs": {
       "summary": "2026-07-16",
       "morning": "2026-12-16",
@@ -64,7 +64,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "RIVP",
@@ -120,7 +120,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "KOEI",
@@ -176,7 +176,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "DLKV",
@@ -232,7 +232,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "HT",
@@ -288,7 +288,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "JDRN",
@@ -342,7 +342,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "HPB",
@@ -398,7 +398,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "AUHR",
@@ -453,7 +453,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "ERNT",
@@ -509,7 +509,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "ZABA",
@@ -565,7 +565,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     },
     {
       "ticker": "ZITO",
@@ -620,7 +620,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-16T19:38:53.741548+01:00"
+      "checked_at": "2026-12-16T22:38:11.599194+01:00"
     }
   ],
   "opportunities": [
