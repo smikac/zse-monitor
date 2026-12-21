@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T18:34:25.480637+01:00",
-    "generated_at_utc": "2026-12-21T17:34:45.203893+00:00",
-    "check_type": "morning",
+    "generated_at": "2026-12-21T22:37:21.063521+01:00",
+    "generated_at_utc": "2026-12-21T21:37:38.172766+00:00",
+    "check_type": "tactical",
     "last_runs": {
       "summary": "2026-07-16",
       "morning": "2026-12-21",
-      "tactical": "2026-12-18"
+      "tactical": "2026-12-21"
     }
   },
   "positions": [
@@ -64,7 +64,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "RIVP",
@@ -120,7 +120,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "KOEI",
@@ -177,7 +177,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "DLKV",
@@ -232,7 +232,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "HT",
@@ -288,7 +288,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "JDRN",
@@ -344,7 +344,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "HPB",
@@ -399,7 +399,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "AUHR",
@@ -454,7 +454,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "ERNT",
@@ -510,7 +510,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": true,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "ZABA",
@@ -565,7 +565,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     },
     {
       "ticker": "ZITO",
@@ -620,7 +620,7 @@
       "pnl_eur": null,
       "pnl_pct": null,
       "wow_event": false,
-      "checked_at": "2026-12-21T18:34:25.480637+01:00"
+      "checked_at": "2026-12-21T22:37:21.063521+01:00"
     }
   ],
   "opportunities": [
@@ -1096,14 +1096,14 @@
   ],
   "forum_signals": [
     {
-      "ticker": "ADPL",
+      "ticker": "HT",
       "action": "KUPI",
       "summary": "Što smo danas tržili. Quote from trial + OPTE danas je to bilo isplativo. Ne bude li sutra u prvom dijelu dana novog većeg istresanja po lijevoj strani i rušenja cijene na većem volumenu, valjalo bi se opet namjestiti na",
       "source_url": "https://dionice.net/forum/tema/61-sto-smo-danas-trzili/",
       "confidence": 0.67
     },
     {
-      "ticker": "HT",
+      "ticker": "ADPL",
       "action": "KUPI",
       "summary": "Što smo danas tržili. Quote from trial + OPTE danas je to bilo isplativo. Ne bude li sutra u prvom dijelu dana novog većeg istresanja po lijevoj strani i rušenja cijene na većem volumenu, valjalo bi se opet namjestiti na",
       "source_url": "https://dionice.net/forum/tema/61-sto-smo-danas-trzili/",
